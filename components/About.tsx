@@ -66,7 +66,7 @@ export default function About() {
         
         <div className="pl-8 md:pl-12">
           <p className="mb-10">
-            Quicksilver Labs is an engineering-led AI firm built by a team of PhDs and industry veterans from Deloitte, ExxonMobil, and Volvo. We are a collective of researchers and practitioners who are constantly exploring new ideas and discussing how businesses can benefit from the frontiers of technology.
+            Quicksilver Labs is an engineering-led AI firm built by a team of PhDs and industry veterans from Deloitte, ExxonMobil, Volvo, Insurance Industry and More. We are a collective of researchers and practitioners who are constantly exploring new ideas and discussing how businesses can benefit from the frontiers of technology.
           </p>
           <p className="mb-10">
             Our team brings deep expertise at every level, from leadership to engineering. We believe AI creates durable advantage when treated as infrastructure, not novelty. We focus on systems that must function under real constraints: imperfect data, regulatory pressure, operational complexity, and long-term ownership.
