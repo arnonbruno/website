@@ -18,7 +18,7 @@ const tools: Tool[] = [
   { name: "Claude", slug: "anthropic" },
   { name: "Gemini", slug: "googlegemini" },
   { name: "CrewAI", slug: "custom:https://www.insightpartners.com/wp-content/uploads/2025/09/crew_ai_transparent.png" },
-  { name: "LangGraph", slug: "custom:https://avatars.githubusercontent.com/u/126733545?s=200&v=4" },
+  { name: "LangGraph", slug: "langchain" },
   { name: "Ollama", slug: "ollama" },
   { name: "Hugging Face", slug: "huggingface" },
   { name: "Node.js", slug: "nodedotjs" },

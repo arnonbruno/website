@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import Section from "./Section";
 import AnimatedHeading from "./AnimatedHeading";
 import MouseReactive from "./MouseReactive";
@@ -11,6 +12,7 @@ interface Article {
   title: string;
   type: string;
   excerpt: string;
+  slug: string;
 }
 
 const articles: Article[] = [
@@ -19,36 +21,42 @@ const articles: Article[] = [
     title: "Position Paper: AI Infrastructure Patterns",
     type: "Position Paper",
     excerpt: "Exploring reusable patterns for building production AI systems that scale reliably under real-world constraints.",
+    slug: "/thinking/ai-infrastructure-patterns",
   },
   {
     id: 2,
-    title: "Research Note: Failure Modes in Production AI",
+    title: "Research Note: The Engineering Experts",
     type: "Research Note",
-    excerpt: "A systematic analysis of how AI systems fail in production and the engineering practices that prevent them.",
+    excerpt: "Breaking the AI Scaling Barrier: How EGGROLL enables cost-effective training of billion-parameter models.",
+    slug: "/thinking/engineering-experts-eggroll",
   },
   {
     id: 3,
     title: "Blog Post: Strategic AI Systems Design",
     type: "Blog Post",
     excerpt: "How to think about AI as infrastructure, not novelty, and design systems that create durable competitive advantage.",
+    slug: "/thinking/strategic-ai-systems",
   },
   {
     id: 4,
     title: "Position Paper: Ownership Transfer in AI Systems",
     type: "Position Paper",
     excerpt: "Best practices for transferring ownership of AI systems to client teams and ensuring long-term operational success.",
+    slug: "/thinking/ownership-transfer",
   },
   {
     id: 5,
     title: "Research Note: Time-Boxed Engagements",
     type: "Research Note",
     excerpt: "Why time-boxed, senior-led engagements deliver better outcomes than open-ended consulting arrangements.",
+    slug: "/thinking/time-boxed-engagements",
   },
   {
     id: 6,
     title: "Blog Post: The Systems Innovation Approach",
     type: "Blog Post",
     excerpt: "How building reusable systems and frameworks compounds over time, making us faster and more reliable.",
+    slug: "/thinking/systems-innovation",
   },
 ];
 
@@ -170,17 +178,22 @@ export default function Thinking() {
                 className="flex-shrink-0 w-full md:w-1/3"
                 style={{ minWidth: "calc(33.333% - 1rem)" }}
               >
-                <div className="border border-black/10 p-6 md:p-8 bg-white/50 hover:bg-white/80 transition-all duration-200 h-full flex flex-col">
-                  <div className="code-accent text-xs tracking-widest text-black/40 mb-3">
-                    {article.type.toUpperCase()}
+                <Link href={article.slug}>
+                  <div className="border border-black/10 p-6 md:p-8 bg-white/50 hover:bg-white/80 transition-all duration-200 h-full flex flex-col cursor-pointer group">
+                    <div className="code-accent text-xs tracking-widest text-black/40 mb-3">
+                      {article.type.toUpperCase()}
+                    </div>
+                    <h3 className="text-xl md:text-2xl font-medium mb-4 text-[#000000] group-hover:underline">
+                      {article.title}
+                    </h3>
+                    <p className="text-[#2D2D2D] leading-relaxed text-base flex-grow mb-4">
+                      {article.excerpt}
+                    </p>
+                    <span className="text-sm text-black/60 group-hover:text-black transition-colors">
+                      Read more →
+                    </span>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-medium mb-4 text-[#000000]">
-                    {article.title}
-                  </h3>
-                  <p className="text-[#2D2D2D] leading-relaxed text-base flex-grow">
-                    {article.excerpt}
-                  </p>
-                </div>
+                </Link>
               </div>
             ))}
           </motion.div>
