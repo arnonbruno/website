@@ -118,7 +118,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-lg md:text-xl text-[#2D2D2D] mb-12"
         >
-          PhD-level engineering. Fortune 500 veterans. Production-grade AI systems.
+          PhD-level experience. Fortune 500 veterans. Production-grade AI systems.
         </motion.p>
 
         <motion.div
