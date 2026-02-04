@@ -23,6 +23,7 @@ const tools: Tool[] = [
   { name: "Hugging Face", slug: "huggingface" },
   { name: "Node.js", slug: "nodedotjs" },
   { name: "Power BI", slug: "custom:https://images.icon-icons.com/2699/PNG/512/microsoft_powerbi_logo_icon_169958.png" },
+  { name: "arXiv", slug: "arxiv" },
   { name: "Grafana", slug: "grafana" },
 ];
 
