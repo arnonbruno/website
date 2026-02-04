@@ -17,7 +17,6 @@ const tools: Tool[] = [
   { name: "Kubernetes", slug: "kubernetes" },
   { name: "Claude", slug: "anthropic" },
   { name: "Gemini", slug: "googlegemini" },
-  { name: "OpenClaw", slug: "custom:https://openclaw.org/assets/images/openclaw-logo.png" },
   { name: "CrewAI", slug: "custom:https://www.insightpartners.com/wp-content/uploads/2025/09/crew_ai_transparent.png" },
   { name: "LangGraph", slug: "custom:https://avatars.githubusercontent.com/u/126733545?s=200&v=4" },
   { name: "Node.js", slug: "nodedotjs" },
@@ -84,8 +83,11 @@ export default function Arsenal() {
                     <img 
                       src={tool.slug.startsWith('custom:') ? tool.slug.replace('custom:', '') : `https://cdn.simpleicons.org/${tool.slug}/000000`}
                       alt={`${tool.name} logo`}
-                      className="w-12 h-12 opacity-60 group-hover:opacity-100 transition-opacity object-contain"
-                      style={{ filter: 'none' }}
+                      className={`${tool.name === 'CrewAI' || tool.name === 'Power BI' ? 'w-20 h-20' : 'w-12 h-12'} opacity-60 group-hover:opacity-100 transition-opacity object-contain`}
+                      style={{ 
+                        filter: tool.name === 'LangGraph' ? 'grayscale(100%) contrast(0%) brightness(0)' : 'none',
+                        mixBlendMode: 'normal'
+                      }}
                     />
                   ) : (
                     <div className="w-12 h-12 flex items-center justify-center">
