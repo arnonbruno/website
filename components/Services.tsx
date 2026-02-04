@@ -12,10 +12,10 @@ export default function Services() {
       content: (
         <>
           <p className="mb-4">
-            We help organizations determine where AI belongs in their business - and what must change to make it work.
+            We help organizations determine where AI belongs in their business and what must change to make it work.
           </p>
           <p>
-            This isn't model selection or vendor evaluation. It's strategic systems thinking: understanding how AI reshapes workflows, incentives, data ownership, and competitive position. We work with leadership teams to map the territory, identify leverage points, and define what success actually requires.
+            In a market flooded with hype, relying on ad-hoc efforts is a critical mistake. As <a href="https://www.mckinsey.com.br/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener noreferrer" className="underline hover:text-black transition-colors">recent reports suggest</a>, companies with centralized AI organizations are significantly more likely to generate value than those without structure. We bring the discipline of PhD-level researchers and the pragmatism of industry veterans to build that structure for you. We ensure your strategy is founded on solid ground, turning potential into durable competitive advantage.
           </p>
         </>
       ),
@@ -41,7 +41,7 @@ export default function Services() {
             We develop new approaches, frameworks, and tooling that advance the craft of AI systems engineering.
           </p>
           <p>
-            This work is results-driven, not academic. Unlike consulting firms that bill clients to reinvent the wheel on every project, we build reusable systems that compound over time. Our innovation work makes us faster and more reliable - which means better outcomes for clients and less inefficiency overall.
+            This work is results-driven, not academic. Unlike consulting firms that bill clients to reinvent the wheel on every project, we build reusable systems that compound over time. Our innovation work makes us faster and more reliable, which means better outcomes for clients and less inefficiency overall.
           </p>
         </>
       ),

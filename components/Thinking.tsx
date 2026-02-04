@@ -132,11 +132,21 @@ export default function Thinking() {
         </div>
         
         <AnimatedHeading
-          className="text-3xl md:text-4xl font-medium mb-12 text-[#000000]"
+          className="text-3xl md:text-4xl font-medium mb-6 text-[#000000]"
           delay={0.1}
         >
           What We're Thinking About
         </AnimatedHeading>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="text-lg text-[#2D2D2D] mb-12 max-w-3xl"
+        >
+          Our team of PhDs and engineers is constantly debating new ideas, dissecting emerging research, and exploring how these advancements can solve real business problems. Here is a glimpse into our ongoing internal dialogue and the insights that drive our work.
+        </motion.p>
 
         {/* Carousel container */}
         <div className="relative overflow-hidden">

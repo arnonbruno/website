@@ -96,7 +96,7 @@ export default function Home() {
             We design and deploy advanced AI systems backed by disciplined engineering and statistical rigor.
           </p>
           <p>
-            We chart where your business must go to compete in the age of AI with you—and to build the systems that get you there.
+            We chart where your business must go to compete in the age of AI with you, and to build the systems that get you there.
           </p>
         </motion.div>
       </section>
