@@ -1,10 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useState, useEffect } from "react";
 import Section from "./Section";
 import AnimatedHeading from "./AnimatedHeading";
-import MouseReactive from "./MouseReactive";
 
 interface Tool {
   name: string;
@@ -18,30 +16,18 @@ const tools: Tool[] = [
   { name: "Docker", slug: "docker" },
   { name: "Kubernetes", slug: "kubernetes" },
   { name: "Claude", slug: "anthropic" },
-  { name: "Gemini", slug: "google" },
+  { name: "Gemini", slug: null },
   { name: "OpenClaw", slug: null },
   { name: "CrewAI", slug: null },
-  { name: "LangGraph", slug: "langchain" },
+  { name: "LangGraph", slug: null },
   { name: "Node.js", slug: "nodedotjs" },
-  { name: "PowerBI", slug: "powerbi" },
+  { name: "Power BI", slug: null },
   { name: "Grafana", slug: "grafana" },
 ];
 
 export default function Arsenal() {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isAutoPlaying, setIsAutoPlaying] = useState(true);
-  const itemsPerView = 4;
-
-  // Auto-rotate every 3 seconds
-  useEffect(() => {
-    if (!isAutoPlaying) return;
-
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % tools.length);
-    }, 3000);
-
-    return () => clearInterval(interval);
-  }, [isAutoPlaying]);
+  // Duplicate the tools array for seamless infinite loop
+  const duplicatedTools = [...tools, ...tools, ...tools];
 
   return (
     <Section id="arsenal">
@@ -60,8 +46,6 @@ export default function Arsenal() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.6 }}
         className="relative z-10"
-        onMouseEnter={() => setIsAutoPlaying(false)}
-        onMouseLeave={() => setIsAutoPlaying(true)}
       >
         <div className="code-accent mb-4 text-xs tracking-widest">
           [ARSENAL]
@@ -74,64 +58,51 @@ export default function Arsenal() {
           Our Arsenal
         </AnimatedHeading>
 
-        {/* Carousel container */}
-        <div className="relative overflow-hidden py-4">
+        {/* Infinite scroll container */}
+        <div className="relative overflow-hidden py-8">
           <motion.div
-            className="flex gap-6 md:gap-8"
+            className="flex gap-8 md:gap-12"
             animate={{
-              x: `-${currentIndex * (100 / itemsPerView)}%`,
+              x: [0, -100 * tools.length],
             }}
             transition={{
-              type: "tween",
-              duration: 0.5,
-              ease: "easeInOut",
-            }}
-            style={{
-              width: `${(tools.length / itemsPerView) * 100}%`,
+              x: {
+                repeat: Infinity,
+                repeatType: "loop",
+                duration: 40,
+                ease: "linear",
+              },
             }}
           >
-            {tools.map((tool, index) => (
+            {duplicatedTools.map((tool, index) => (
               <div
                 key={`${tool.name}-${index}`}
-                className="flex-shrink-0"
-                style={{ width: `calc(${100 / tools.length}% - 1.5rem)` }}
+                className="flex-shrink-0 w-32 h-32"
               >
-                <div className="border border-black/10 p-8 bg-white/50 hover:bg-white/80 transition-all duration-200 aspect-square flex flex-col items-center justify-center gap-4 group">
+                <div className="border border-black/10 p-6 bg-transparent hover:bg-white/50 transition-all duration-200 h-full flex flex-col items-center justify-center gap-3 group">
                   {tool.slug ? (
                     <img 
-                      src={`https://cdn.simpleicons.org/${tool.slug}`} 
+                      src={`https://cdn.simpleicons.org/${tool.slug}/000000`} 
                       alt={`${tool.name} logo`}
-                      className="w-16 h-16 opacity-70 group-hover:opacity-100 transition-opacity"
+                      className="w-12 h-12 opacity-60 group-hover:opacity-100 transition-opacity object-contain"
+                      style={{ filter: 'none' }}
                     />
                   ) : (
-                    <div className="w-16 h-16 bg-black/5 rounded flex items-center justify-center text-xs font-mono text-black/50">
-                      {tool.name.substring(0, 2).toUpperCase()}
+                    <div className="w-12 h-12 flex items-center justify-center">
+                      <span className="text-xs font-mono font-semibold text-black/40 group-hover:text-black/70 transition-colors text-center leading-tight">
+                        {tool.name}
+                      </span>
                     </div>
                   )}
-                  <span className="text-sm font-medium text-black/70 group-hover:text-black transition-colors">
-                    {tool.name}
-                  </span>
                 </div>
               </div>
             ))}
           </motion.div>
         </div>
 
-        {/* Navigation dots */}
-        <div className="flex justify-center gap-2 mt-8 overflow-hidden max-w-full flex-wrap px-4">
-          {tools.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => setCurrentIndex(index)}
-              className={`w-1.5 h-1.5 rounded-full transition-all duration-200 flex-shrink-0 ${
-                index === currentIndex
-                  ? "bg-black w-6"
-                  : "bg-black/20 hover:bg-black/40"
-              }`}
-              aria-label={`Go to slide ${index + 1}`}
-            />
-          ))}
-        </div>
+        <p className="text-center text-sm text-black/50 mt-6 code-accent">
+          [CONTINUOUS_DEPLOYMENT]
+        </p>
       </motion.div>
     </Section>
   );
