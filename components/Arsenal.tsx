@@ -18,7 +18,8 @@ const tools: Tool[] = [
   { name: "Claude", slug: "anthropic" },
   { name: "Gemini", slug: "googlegemini" },
   { name: "CrewAI", slug: "custom:https://www.insightpartners.com/wp-content/uploads/2025/09/crew_ai_transparent.png" },
-  { name: "LangGraph", slug: "custom:https://avatars.githubusercontent.com/u/126733545?s=200&v=4" },
+  { name: "Ollama", slug: "ollama" },
+  { name: "Hugging Face", slug: "huggingface" },
   { name: "Node.js", slug: "nodedotjs" },
   { name: "Power BI", slug: "custom:https://images.icon-icons.com/2699/PNG/512/microsoft_powerbi_logo_icon_169958.png" },
   { name: "Grafana", slug: "grafana" },
@@ -84,10 +85,7 @@ export default function Arsenal() {
                       src={tool.slug.startsWith('custom:') ? tool.slug.replace('custom:', '') : `https://cdn.simpleicons.org/${tool.slug}/000000`}
                       alt={`${tool.name} logo`}
                       className={`${tool.name === 'CrewAI' || tool.name === 'Power BI' ? 'w-20 h-20' : 'w-12 h-12'} opacity-60 group-hover:opacity-100 transition-opacity object-contain`}
-                      style={{ 
-                        filter: tool.name === 'LangGraph' ? 'grayscale(100%) contrast(0%) brightness(0)' : 'none',
-                        mixBlendMode: 'normal'
-                      }}
+                      style={{ filter: 'none' }}
                     />
                   ) : (
                     <div className="w-12 h-12 flex items-center justify-center">
