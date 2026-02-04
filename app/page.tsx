@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Hero from "@/components/Hero";
 import Section from "@/components/Section";
 import Services from "@/components/Services";
+import Arsenal from "@/components/Arsenal";
 import Process from "@/components/Process";
 import Thinking from "@/components/Thinking";
 import About from "@/components/About";
@@ -102,6 +103,7 @@ export default function Home() {
       </section>
 
       <Services />
+      <Arsenal />
       <Process />
       <Thinking />
       <About />
