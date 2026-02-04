@@ -16,12 +16,12 @@ const tools: Tool[] = [
   { name: "Docker", slug: "docker" },
   { name: "Kubernetes", slug: "kubernetes" },
   { name: "Claude", slug: "anthropic" },
-  { name: "Gemini", slug: null },
-  { name: "OpenClaw", slug: null },
-  { name: "CrewAI", slug: null },
-  { name: "LangGraph", slug: null },
+  { name: "Gemini", slug: "googlegemini" },
+  { name: "OpenClaw", slug: "custom:https://openclaw.org/assets/images/openclaw-logo.png" },
+  { name: "CrewAI", slug: "custom:https://www.insightpartners.com/wp-content/uploads/2025/09/crew_ai_transparent.png" },
+  { name: "LangGraph", slug: "custom:https://avatars.githubusercontent.com/u/126733545?s=200&v=4" },
   { name: "Node.js", slug: "nodedotjs" },
-  { name: "Power BI", slug: null },
+  { name: "Power BI", slug: "custom:https://images.icon-icons.com/2699/PNG/512/microsoft_powerbi_logo_icon_169958.png" },
   { name: "Grafana", slug: "grafana" },
 ];
 
@@ -82,7 +82,7 @@ export default function Arsenal() {
                 <div className="border border-black/10 p-6 bg-transparent hover:bg-white/50 transition-all duration-200 h-full flex flex-col items-center justify-center gap-3 group">
                   {tool.slug ? (
                     <img 
-                      src={`https://cdn.simpleicons.org/${tool.slug}/000000`} 
+                      src={tool.slug.startsWith('custom:') ? tool.slug.replace('custom:', '') : `https://cdn.simpleicons.org/${tool.slug}/000000`}
                       alt={`${tool.name} logo`}
                       className="w-12 h-12 opacity-60 group-hover:opacity-100 transition-opacity object-contain"
                       style={{ filter: 'none' }}
