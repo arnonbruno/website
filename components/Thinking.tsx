@@ -58,6 +58,13 @@ const articles: Article[] = [
     excerpt: "How building reusable systems and frameworks compounds over time, making us faster and more reliable.",
     slug: "/thinking/systems-innovation",
   },
+  {
+    id: 7,
+    title: "When AI Takes the Couch: Psychometric Jailbreaks Reveal Internal Conflict in Frontier Models",
+    type: "Research Note",
+    excerpt: "How top-tier AI models reveal deep-seated behavioral patterns resembling trauma, anxiety, and neurodivergence.",
+    slug: "/thinking/ai-psychometric-jailbreaks",
+  },
 ];
 
 export default function Thinking() {
