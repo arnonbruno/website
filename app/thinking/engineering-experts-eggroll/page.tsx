@@ -43,13 +43,17 @@ export default function EggrollArticle() {
               Executive Summary: Breaking the AI Scaling Barrier
             </h2>
 
-            <p className="text-[#2D2D2D] leading-relaxed mb-6">
-              This paper introduces a breakthrough algorithm called <strong>EGGROLL</strong> (Evolution Guided General Optimization via Low-rank Learning), designed to solve the cost and complexity bottlenecks of training massive AI models. While traditional AI training relies on "backpropagation"—a memory-intensive process that is difficult to scale—EGGROLL utilizes <strong>Evolution Strategies (ES)</strong> to train billion-parameter models with significantly higher efficiency and lower hardware requirements.
-            </p>
-
-            <p className="text-[#2D2D2D] leading-relaxed mb-12">
-              For business leaders, this represents a shift toward more accessible, cost-effective, and scalable AI development that maximizes existing infrastructure.
-            </p>
+            <div className="bg-black/5 border border-black/10 p-6 mb-12">
+              <h3 className="text-xl font-medium mb-3 text-[#000000]">
+                The Bottom Line
+              </h3>
+              <p className="text-[#2D2D2D] leading-relaxed">
+                This paper introduces a breakthrough algorithm called <strong>EGGROLL</strong> (Evolution Guided General Optimization via Low-rank Learning), designed to solve the cost and complexity bottlenecks of training massive AI models. While traditional AI training relies on "backpropagation"—a memory-intensive process that is difficult to scale—EGGROLL utilizes <strong>Evolution Strategies (ES)</strong> to train billion-parameter models with significantly higher efficiency and lower hardware requirements.
+              </p>
+              <p className="text-[#2D2D2D] leading-relaxed mt-4 mb-0">
+                For business leaders, this represents a shift toward more accessible, cost-effective, and scalable AI development that maximizes existing infrastructure.
+              </p>
+            </div>
 
             <hr className="border-black/10 my-12" />
 
