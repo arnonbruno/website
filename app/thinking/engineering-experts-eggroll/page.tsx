@@ -29,12 +29,12 @@ export default function EggrollArticle() {
             [RESEARCH NOTE]
           </div>
           
-          <h1 className="text-4xl md:text-5xl font-medium mb-4 text-[#000000] leading-tight">
-            The Engineering Experts
+          <h1 className="text-4xl md:text-5xl font-medium mb-6 text-[#000000] leading-tight">
+            Breaking the AI Scaling Barrier: How EGGROLL enables cost-effective training of billion-parameter models.
           </h1>
           
-          <p className="text-xl text-[#2D2D2D] mb-12 leading-relaxed">
-            Breaking the AI Scaling Barrier: How EGGROLL enables cost-effective training of billion-parameter models.
+          <p className="text-xs text-black/50 mb-12">
+            by The engineering experts
           </p>
 
           {/* Article content */}

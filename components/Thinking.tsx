@@ -25,9 +25,9 @@ const articles: Article[] = [
   },
   {
     id: 2,
-    title: "Research Note: The Engineering Experts",
+    title: "Breaking the AI Scaling Barrier: How EGGROLL enables cost-effective training of billion-parameter models.",
     type: "Research Note",
-    excerpt: "Breaking the AI Scaling Barrier: How EGGROLL enables cost-effective training of billion-parameter models.",
+    excerpt: "A breakthrough algorithm designed to solve the cost and complexity bottlenecks of training massive AI models.",
     slug: "/thinking/engineering-experts-eggroll",
   },
   {
