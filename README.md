@@ -1,6 +1,7 @@
 # Quicksilver Labs Website
 
 A minimal, industrial-design website built with Next.js, React, and Tailwind CSS.
+This repository is a fork of [deac0nblues/website](https://github.com/deac0nblues/website).
 
 ## Prerequisites
 
@@ -21,16 +22,17 @@ If you don't have Node.js installed:
 
 1. **Clone the repository** (if you haven't already):
 ```bash
-git clone https://github.com/deac0nblues/website.git
+git clone https://github.com/arnonbruno/website.git
 cd website
 ```
 
 2. **Install dependencies**:
 ```bash
-npm install
+npm ci
 ```
 
-This will install all required packages including Next.js, React, Tailwind CSS, Framer Motion, and other dependencies.
+This installs the versions in `package-lock.json`. The install and production
+build were checked on Linux with Node.js 22.23.4 and npm 10.9.9.
 
 ## Running Locally
 
