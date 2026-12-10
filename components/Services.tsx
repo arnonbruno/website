@@ -15,7 +15,7 @@ export default function Services() {
             We help organizations determine where AI belongs in their business - and what must change to make it work.
           </p>
           <p>
-            This isn't model selection or vendor evaluation. It's strategic systems thinking: understanding how AI reshapes workflows, incentives, data ownership, and competitive position. We work with leadership teams to map the territory, identify leverage points, and define what success actually requires.
+            This isn&apos;t model selection or vendor evaluation. It&apos;s strategic systems thinking: understanding how AI reshapes workflows, incentives, data ownership, and competitive position. We work with leadership teams to map the territory, identify leverage points, and define what success actually requires.
           </p>
         </>
       ),
