@@ -135,7 +135,7 @@ export default function Thinking() {
           className="text-3xl md:text-4xl font-medium mb-12 text-[#000000]"
           delay={0.1}
         >
-          What We're Thinking About
+          What We&apos;re Thinking About
         </AnimatedHeading>
 
         {/* Carousel container */}

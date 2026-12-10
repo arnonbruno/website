@@ -148,10 +148,10 @@ export default function Process() {
             <div>
               <h3 className="text-xl md:text-2xl font-medium mb-4 text-[#FAFAFA]">Strategy Engagements</h3>
               <p>
-                Fast-turn strategic work with leadership teams, typically completed in under a month. We assess where AI creates leverage in your business, map technical and organizational risks, validate that they're solvable, and deliver a concrete plan with clear ownership and next steps.
+                Fast-turn strategic work with leadership teams, typically completed in under a month. We assess where AI creates leverage in your business, map technical and organizational risks, validate that they&apos;re solvable, and deliver a concrete plan with clear ownership and next steps.
               </p>
               <p className="mt-4">
-                No six-month discovery phases. No PowerPoints left to gather dust. You get decisive direction from people who've built these systems before.
+                No six-month discovery phases. No PowerPoints left to gather dust. You get decisive direction from people who&apos;ve built these systems before.
               </p>
             </div>
             
@@ -161,7 +161,7 @@ export default function Process() {
                 End-to-end system design and deployment. We take responsibility for architecture, implementation, production deployment, and ownership transfer.
               </p>
               <p className="mt-4">
-                We don't sell perpetual services. We build systems, document them, transfer ownership, and teach your team how to operate and evolve what we deliver.
+                We don&apos;t sell perpetual services. We build systems, document them, transfer ownership, and teach your team how to operate and evolve what we deliver.
               </p>
             </div>
           </div>
